@@ -189,7 +189,7 @@ This section clears away one common misreading bearing on the thesis, and plainl
 ---
 
 *Paper:* TATHAGATA-P05 · 如來十力與四無所畏 · **The Mastery of the Tathāgata · Part 4 · The Ten Powers, Four Fearlessnesses, and Eighteen Distinctive Dharmas**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大智度論》T1509、《大方廣佛華嚴經》T0279、《大般涅槃經》T0374）。Pāli 引文採 PTS reference 雙軌標示（本分區為大乘，無 Pāli 雙軌義務）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

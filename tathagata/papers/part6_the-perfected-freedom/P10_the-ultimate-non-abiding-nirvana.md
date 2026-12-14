@@ -236,7 +236,7 @@ This section clears away one misreading and plainly marks two reservations. This
 ---
 
 *Paper:* TATHAGATA-P10 · 究竟無住處涅槃·兩軸之終 · **The Mastery of the Tathāgata · Part 6 · The Ten Masteries, the Great Nirvāṇa, and the Perfection of Non-Abiding（the division's close）**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《成唯識論》T1585、《大智度論》T1509、《仁王般若波羅蜜經》T0245）。Loci corrected against the XML: [^3] to p0048b19, [^8] adjacent verse to p0826c24, and [^5] recorded as the text's "亦說為常." The sublime-awakening seam passage (§2.3) is shared with the realization axis's SAMBODHI-P03, two readings, the seam's doctrine reserved to the author. The complete-versus-forming convergence, the cross-axis "heteromorphic, not hierarchically superior," the two vehicles' without-remainder ("no different from a Buddha's, but without the awakening's work of benefiting others") and ultimacy, the turning-from-the-small-to-the-great, the term "primal-grade ignorance," and the discrimination of *apratiṣṭhita* / *apratihata* are all reserved to the author and to cross-axis convergence. *apratihata-vimokṣa* is a Sanskrit restitution (a parenthetical note, not the text's own words). Pāli 引文採 PTS reference 雙軌標示（本分區為大乘，無 Pāli 雙軌義務）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

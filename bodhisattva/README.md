@@ -43,4 +43,4 @@
 
 ---
 
-*指月 Pointing at the Moon · The Attainment Signatures · 菩薩自在 · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*
+*Waken · The Attainment Signatures · 菩薩自在 · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*

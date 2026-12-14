@@ -166,7 +166,7 @@ This section clears away two opposed misreadings, and plainly marks one adjudica
 ---
 
 *Paper:* TATHAGATA-P07 · 如來三十二相與八十種好 · **The Mastery of the Tathāgata · Part 5 · The Marks, the Great Compassion, and the All-Kinds Wisdom**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大智度論》T1509、《大方廣佛華嚴經》T0279、《大般涅槃經》T0374）。Fascicle of [^1] corrected against the XML to fascicle 29. Pāli 引文採 PTS reference 雙軌標示（本分區為大乘，無 Pāli 雙軌義務）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

@@ -189,7 +189,7 @@ As the **second seam paper**, it meets the Realization axis's "The Ground Where 
 ---
 
 *Paper:* TATHAGATA-P01 · 名滿之地 · **The Mastery of the Tathāgata · Part 1 · The Names**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大智度論》T1509、《大般涅槃經》T0374、《大方廣佛華嚴經》T0279、《菩薩瓔珞本業經》T1485、《成唯識論》T1585）。Pāli 引文採 PTS reference 雙軌標示（本分區為大乘，無 Pāli 雙軌義務）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

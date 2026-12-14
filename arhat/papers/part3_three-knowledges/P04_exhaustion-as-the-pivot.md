@@ -193,7 +193,7 @@ So, judging the three knowledges and six powers by P01's frame: the powers are n
 ---
 
 *Paper:* ARHAT-P04 · 漏盡通為樞 · **The Mastery of the Arhat · Part 3 · The Three Knowledges and Six Powers**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《增壹阿含經》T0125、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（vault 未收者俟後補）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

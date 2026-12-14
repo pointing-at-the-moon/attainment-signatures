@@ -203,7 +203,7 @@ As the *seam paper*, it meets the Realization axis's BODHI-P01, "Not a Continuat
 ---
 
 *Paper:* BODHI-P01 · 菩薩自在不繼阿羅漢果 · **The Bodhisattva's Mastery · Part 1 · The Vow as Entry**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《瑜伽師地論》T1579、《大方廣佛華嚴經》T0279、《大智度論》T1509）。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。「願／行菩提心」對舉、「不繼阿羅漢果」否定句皆非三源逐字明文，依檢索缺口記錄標明為作者裁定之讀法（詳第五節）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

@@ -190,7 +190,7 @@ This section clears three misreadings adjacent to the thesis, the latter two bea
 ---
 
 *Paper:* BODHI-P07 · 不退轉與任運：忍後的自在 · **The Bodhisattva's Mastery · Part 4 · The Forbearance of Non-Arising**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《十地經》T0287、《十地經論》T1522、《大智度論》T1509）。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。The three-fold doxography of "non-regress of position · conduct · mindfulness" is largely later (Tiantai · Yogācāra stage-matching), **not a list directly extractable from this paper's four designated sources**; this paper grounds "irreversibility" purely on the four sources' canonical witness (the *Śāstra*'s avaivartika · neither lost nor regressing; the *Daśabhūmika*'s the activity of mind, will, and consciousness no longer manifesting), not passing the later three-fold scheme off as the four sources, the placement of "non-regress of mindfulness" left to the author (see §V). The eighth ground's effortless flow and non-regress are all bound to the bodhisattva's causal stage, strictly distinct from the tathāgata's fruit-stage (the buddhas exhort "you have not yet attained," the eighth ground's ten masteries → P08); the ultimate ground of the forbearance / non-regress (the seventh / eighth) is disputed in the canon, taken up from P06 without adjudication. Effortless flow (effort-free) is not idleness — what is let go is the deliberately contrived strivings, not the conduct of delivering beings (§V).
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

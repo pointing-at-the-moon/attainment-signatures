@@ -226,7 +226,7 @@ This section clears away three misreadings adjacent to the paper's thesis; the l
 ---
 
 *Paper:* BODHI-P09 · 無住處涅槃義 · **The Bodhisattva's Mastery · Part 6 · The Refused Rest**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Attainment Signatures（證 自在簽名）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《成唯識論》T1585、《攝大乘論》T1593、《大智度論》T1509）。本篇為大乘分區，無巴利雙軌義務；引文均依 CBETA XML 實核（含卷數更正：智論不取涅槃段為卷四十八〈四念處品第十九〉，原檢索誤記卷十九，已正）。Three boundaries (see §V): first, "non-abiding nirvāṇa" is a Yogācāra/Saṃgraha term; the *Mahāprajñāpāramitā-śāstra* supplies the doctrinal substance but **contains not the term anywhere** (verified: all 33 occurrences of "non-abiding" are non-nirvāṇa senses), and this paper does not cite it as the term's source. Second, this paper takes non-abiding nirvāṇa as the bodhisattva's **causal-stage orientation / turning-of-the-basis mark**, its fruit-stage perfection "only the buddha has four" belonging to this axis's tathāgata division and the author's adjudication; this paper **adjudicates neither causal-versus-fruit superiority nor cross-division reconciliation**. Third, the Saṃgraha's "the bodhisattva's extinction is non-abiding nirvāṇa" and the *Cheng weishi lun*'s "only the buddha has four · the bodhisattva cultivates its provisions" stand side by side without being forced into one, the ground-by-ground placement left to the author. The Sanskrit correspondences of *apratiṣṭhita-nirvāṇa* / *āśrayaparāvṛtti* are not directly verified in the Chinese-translation XML, marked by standard equivalents.
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures
