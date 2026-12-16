@@ -196,9 +196,9 @@ As the *seam paper*, it meets the Realization axis's BODHI-P01, "Not a Continuat
 
 - **★ Realization-axis BODHI-P01, "Not a Continuation of Arhatship"** (parallel · seam paper): reads the same body of canon on the independence of bodhicitta. Realization reads "the independence of the road" (the path not succeeding), Attainment "the independence of the fruit" (the mastery not succeeding); one at arising, divided at walking and arrival.
 - **★ *The Mastery of the Arhat*, ARHAT-P01, "The Exhaustion of Taints Is Mastery"** (Attainment-axis Div 1 · contrast): the baseline for 3.2 and 3.3. The arhat's mastery is signed by taking (exhaustion, subtraction, severance-measure); the bodhisattva's by not-taking (the vow, accumulation-measure) — not a high-and-low on one ruler, but two distinct vehicles' freedoms.
-- **BODHI-P02, "The Two Boundless Accumulations"** (forthcoming): this paper's 3.3 establishes "measured by accumulation, not by severance"; P02 treats in full the two boundless accumulations as mastery measured by accumulation.
-- **BODHI-P09, "Non-Abiding Nirvāṇa"** (forthcoming): this paper's 3.2 establishes "not-taking" as the bodhisattva's mastery's signature, opening only its vein; P09 treats in full non-abiding nirvāṇa (abiding neither in birth-and-death nor nirvāṇa).
-- **BODHI-P10, "The Ultimate Adjudication of the Bodhisattva's and the Arhat's Masteries"** (forthcoming · closing): this paper opens the divergence of the two masteries; P10 makes its final side-by-side adjudication.
+- **BODHI-P02, "The Two Boundless Accumulations"** (subsequent): this paper's 3.3 establishes "measured by accumulation, not by severance"; P02 treats in full the two boundless accumulations as mastery measured by accumulation.
+- **BODHI-P09, "Non-Abiding Nirvāṇa"** (subsequent): this paper's 3.2 establishes "not-taking" as the bodhisattva's mastery's signature, opening only its vein; P09 treats in full non-abiding nirvāṇa (abiding neither in birth-and-death nor nirvāṇa).
+- **BODHI-P10, "The Ultimate Adjudication of the Bodhisattva's and the Arhat's Masteries"** (subsequent · closing): this paper opens the divergence of the two masteries; P10 makes its final side-by-side adjudication.
 
 ---
 

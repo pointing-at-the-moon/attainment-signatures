@@ -184,9 +184,9 @@ As the *seam paper*, it meets the Realization axis's "The Approach to the Exhaus
 ## 系列論文交叉引用索引
 
 - **★ Realization-axis SRAMANA-P09, "The Approach to the Exhaustion of Taints"** (parallel · seam paper): this paper reads the same passage of exhaustion in common (T02n0099_p0223c01). Realization reads "the last cut completes," Attainment reads "freedom begins here"; two faces of one instant. The shared seam question flagged in P09's §VI (simultaneity or sub-momentary sequence) is adjudicated in this paper's 3.2, following the Kośa's co-arising, as "co-arising without before-or-after."
-- **ARHAT-P02, "The Unshakable Liberation of Mind"** (forthcoming): this paper establishes the twofold-liberation 定型句 in 2.3; P02 treats in full the "unshakable" (*akuppā*) aspect of the liberation of mind — the freedom that cannot be moved.
-- **ARHAT-P03, "Liberation by Wisdom and Liberation Both-Ways Distinguished"** (forthcoming): the twofold liberation of 2.3; P03 discriminates the two types, liberation by wisdom (wisdom alone) and liberation both-ways (with cessation-attainment).
-- **ARHAT-P05, "Supernormal Powers Are Not Mastery"** (forthcoming): this paper's 3.3 and §V break "mastery = powers," setting the keynote; P05 treats in full the discrimination of power from mastery.
+- **ARHAT-P02, "The Unshakable Liberation of Mind"** (subsequent): this paper establishes the twofold-liberation 定型句 in 2.3; P02 treats in full the "unshakable" (*akuppā*) aspect of the liberation of mind — the freedom that cannot be moved.
+- **ARHAT-P03, "Liberation by Wisdom and Liberation Both-Ways Distinguished"** (subsequent): the twofold liberation of 2.3; P03 discriminates the two types, liberation by wisdom (wisdom alone) and liberation both-ways (with cessation-attainment).
+- **ARHAT-P05, "Supernormal Powers Are Not Mastery"** (subsequent): this paper's 3.3 and §V break "mastery = powers," setting the keynote; P05 treats in full the discrimination of power from mastery.
 
 ---
 

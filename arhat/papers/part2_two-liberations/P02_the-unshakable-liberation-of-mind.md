@@ -191,7 +191,7 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 ## 系列論文交叉引用索引
 
 - **ARHAT-P01, "The Exhaustion of Taints Is Mastery"** §2.3, §3.3: this paper continues P01's twofold-liberation 定型句 (2.1) and grammar of subtraction (3.2's "the unshakable is still subtraction" directly continues P01's 3.3); the unshakable is the thoroughgoing of P01's "nothing left to bind."
-- **ARHAT-P03, "Liberation by Wisdom and Liberation Both-Ways Distinguished"** (forthcoming): this paper takes the "liberation of mind" side to treat the unshakable; P03 takes the discrimination of the twofold liberation (by wisdom / both-ways), composing with this paper the full breadth of Part 2.
+- **ARHAT-P03, "Liberation by Wisdom and Liberation Both-Ways Distinguished"** (subsequent): this paper takes the "liberation of mind" side to treat the unshakable; P03 takes the discrimination of the twofold liberation (by wisdom / both-ways), composing with this paper the full breadth of Part 2.
 - **★ Realization-axis SRAMANA-P08, "The Five Higher Fetters Exhausted"** (seam side-reference): this paper's 2.3 "all the fetters of being exhausted" bears on P08's "the five higher fetters exhausted" — the fetters of being exhausted to where not one can move is this paper's unshakable; Realization speaks of their severing (how exhausted), Attainment of their aspect (exhausted to the unshakable).
 
 ---
