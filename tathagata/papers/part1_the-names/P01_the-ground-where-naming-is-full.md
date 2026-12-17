@@ -110,7 +110,7 @@ This third layer also fixes this paper's place in the whole division: this paper
 
 ## IV. Interdisciplinary Convergence
 
-(This paper deliberately omits the interdisciplinary-convergence section; the rationale is given in §VI. "Marking a perfected existence by name" does resemble the philosophy of language's "proper name vs definite description" (Kripke's rigid designator) or the "authentication" of signature-study; yet both argue from the formal structure of reference and certification, and only superficially resemble the ten epithets' sense of "naming-full is being-full · the name is the readable aspect of mastery" — where the name is not an external reference but the self-disclosure of completeness itself. To force the convergence would falsify; better to leave it out, and should a genuinely convergent deep structure appear in a later paper, treat it there in its own section.)
+(This paper deliberately omits the interdisciplinary-convergence section; the rationale is given in §VI. "Marking a perfected existence by name" does resemble the philosophy of language's "proper name vs definite description" (Kripke's rigid designator) or the "authentication" of signature-study; yet both argue from the formal structure of reference and certification, and only superficially resemble the ten epithets' sense of "naming-full is being-full · the name is the readable aspect of mastery" — where the name is not an external reference but the self-disclosure of completeness itself. To force the convergence would falsify; better to leave it out.)
 
 ## V. Middle-Way Corrections
 
