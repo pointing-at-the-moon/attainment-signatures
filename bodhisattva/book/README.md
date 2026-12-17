@@ -2,7 +2,7 @@
 
 證軸 Division 2 之成書（book-phase）目錄。主綱：`BODHISATTVA_BOOK_PLAN.md`。
 
-- `parts/` — ZH 書章（金標準先行）
+- `parts/` — 中文書章（金標準先行）
 - `transitions/` — 5 過渡章
 - `appendix/` — 學術腳註索引、名相對照
 - `en/` — EN 鏡像
