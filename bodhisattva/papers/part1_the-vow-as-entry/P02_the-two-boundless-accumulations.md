@@ -208,5 +208,5 @@ This section clears three misreadings adjacent to the thesis, the latter two bea
 *Paper:* BODHI-P02 · 二資糧無量 · **The Bodhisattva's Mastery · Part 1 · The Vow as Entry**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《攝大乘論》T1593、《大智度論》T1509）。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。「三大阿僧祇」之「大」字、「福德／智慧資糧」分立複合詞、「積集量自在 vs 斷結量果」之成對對比，皆如實標明（諸源作「三阿僧祇」；split／合稱二形並陳；成對對比為作者裁定之讀法）——詳第五節。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《攝大乘論》T1593、《大智度論》T1509）。本篇為大乘分區，無巴利雙軌義務。「三大阿僧祇」之「大」字、「福德／智慧資糧」分立複合詞、「積集量自在 vs 斷結量果」之成對對比，皆如實標明（諸源作「三阿僧祇」；split／合稱二形並陳；成對對比為作者裁定之讀法）——詳第五節。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures
