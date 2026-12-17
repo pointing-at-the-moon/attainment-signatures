@@ -189,5 +189,5 @@ This section clears three misreadings adjacent to the thesis, the first bearing 
 *Paper:* BODHI-P03 · 六度為自在之形 · **The Bodhisattva's Mastery · Part 2 · The Perfections**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大智度論》T1509、《瑜伽師地論》T1579、《攝大乘論》T1593）。本篇為大乘分區，無巴利雙軌義務。A single connected passage assigning each of the six to self-and-other benefit is not independently found in the *Yogācārabhūmi*'s Bodhisattva-ground; it is compensated with three witnesses (the general self-and-other gate + the blind-and-guide simile + the six benefiting beings), fabricating no per-pāramitā connected line (see §V).
+*CBETA collation:* All citations are collated against the CBETA electronic canon (*Mahāprajñāpāramitā-śāstra*, T1509; *Yogācārabhūmi*, T1579; *Mahāyāna-saṃgraha*, T1593). A single connected passage assigning each of the six to self-and-other benefit is not independently found in the *Yogācārabhūmi*'s Bodhisattva-ground; it is compensated with three witnesses (the general self-and-other gate + the blind-and-guide simile + the six benefiting beings), fabricating no per-pāramitā connected line (see §V).
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures
