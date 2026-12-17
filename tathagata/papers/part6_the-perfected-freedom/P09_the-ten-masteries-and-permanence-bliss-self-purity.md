@@ -166,5 +166,5 @@ This section clears away one misreading and plainly marks two reservations.
 *Paper:* TATHAGATA-P09 · 如來十自在與常樂我淨 · **The Mastery of the Tathāgata · Part 6 · The Ten Masteries, the Great Nirvāṇa, and the Perfection of Non-Abiding**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《大般涅槃經》T0374）。The *Nirvāṇa*'s "self" virtue (self / no-self middle way, the universality of the buddha-nature) is recorded without adjudicating. Pāli 引文採 PTS reference 雙軌標示（本分區為大乘，無 Pāli 雙軌義務）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《大般涅槃經》T0374）。The *Nirvāṇa*'s "self" virtue (self / no-self middle way, the universality of the buddha-nature) is recorded without adjudicating.
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures
