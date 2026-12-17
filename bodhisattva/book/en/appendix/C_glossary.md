@@ -48,7 +48,7 @@ Each entry gives: **English rendering — Chinese — Sanskrit romanization — 
 - **Direct seeing** — 現觀 — (Ch.) — seeing reality on the spot, not inferring it at the remove of a concept.
 - **Effortless flow / effort-free** — 任運／無功用 — anābhoga — turning of itself without deliberate exertion; the eighth ground's mark of letting go of effort, gaining the effort-free dharma.
 - **Avaivartika / non-regress** — 阿鞞跋致／不退轉 — avaivartika — irreversibility; the canon's own name for "non-regress."
-- **The ten masteries** — 十自在 — (Ch.) — what the eighth-ground bodhisattva gains: over life, mind, wealth, karma, birth, vow, resolve, psychic power, knowledge, Dharma (Xuanzang's wording differs slightly); countering ten fears. The *bodhisattva's* causal-stage mastery, a different list from "the buddhas' ten kinds of mastery."
+- **The ten masteries** — 十自在 — (Ch.) — what the eighth-ground bodhisattva gains: over life, mind, wealth, karma, birth, vow, resolve, psychic power, knowledge, Dharma (Śīladharma's wording differs slightly); countering ten fears. The *bodhisattva's* causal-stage mastery, a different list from "the buddhas' ten kinds of mastery."
 
 ## V. The Two Nirvāṇas and the Two Obstructions
 
