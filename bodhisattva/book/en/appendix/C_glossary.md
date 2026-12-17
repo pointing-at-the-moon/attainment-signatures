@@ -59,7 +59,7 @@ Each entry gives: **English rendering — Chinese — Sanskrit romanization — 
 - **The afflictive obstruction / the cognitive obstruction** — 煩惱障／所知障 — kleśa-āvaraṇa / jñeya-āvaraṇa — each obstructing one fruit: the afflictive obstructs nirvāṇa (liberation), the cognitive obstructs awakening (the buddha's knowing); the two vehicles cut only the former, the bodhisattva both.
 - **No-more-becoming** — 不受後有 — (Ch.) — receiving no future birth-and-death body; the arhat's mastery's seal, set against the bodhisattva's "to the end of future time."
 - **Great compassion and wisdom** — 大悲般若 — mahākaruṇā / mahāprajñā — by compassion not abiding in nirvāṇa, by wisdom not abiding in birth-and-death; in twofold flow, causing non-abiding in both extremes.
-- **Only the buddha has four** — 唯佛具四 — (Ch.) — the four nirvāṇas are full only in the buddha; the no-abode nirvāṇa's fruit-stage fullness belongs to the buddha, the book taking the bodhisattva's causal-stage orientation, the fruit-stage fullness belonging to the tathāgata division.
+- **Only the buddha has four** — 唯佛具四 — (Ch.) — the four nirvāṇas are full only in the buddha; the no-abode nirvāṇa's fruit-stage fullness belongs to the buddha, the book taking the bodhisattva's causal-stage orientation, the fruit-stage fullness treated in the Tathāgata division, P10, "The Ultimate Non-Abiding Nirvāṇa—The Terminus of Both Axes".
 
 ## VI. The Rest
 
