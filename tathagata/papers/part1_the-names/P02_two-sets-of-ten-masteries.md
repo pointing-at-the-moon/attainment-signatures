@@ -176,5 +176,5 @@ This section clears away three common misreadings bearing on the thesis.
 *Paper:* TATHAGATA-P02 · 兩種十自在 · **The Mastery of the Tathāgata · Part 1 · The Names**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《十地經》T0287、《十地經論》T1522、《大智度論》T1509）。
+*CBETA collation:* All citations are collated against the CBETA electronic canon (*Avataṃsaka-sūtra*, T0279; *Daśabhūmika*, T0287; *Daśabhūmika-vyākhyāna*, T1522; *Mahāprajñāpāramitā-śāstra*, T1509).
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

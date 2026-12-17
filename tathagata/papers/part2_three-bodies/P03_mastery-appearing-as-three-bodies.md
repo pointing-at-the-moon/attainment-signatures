@@ -199,5 +199,5 @@ This section clears away three common misreadings bearing on the thesis.
 *Paper:* TATHAGATA-P03 · 自在現為三身 · **The Mastery of the Tathāgata · Part 2 · The Three Bodies**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《成唯識論》T1585、《攝大乘論本》T1594、《佛地經論》T1530、《瑜伽師地論》T1579）。
+*CBETA collation:* All citations are collated against the CBETA electronic canon (*Cheng weishi lun*, T1585; *Mahāyāna-saṃgraha*, T1594; *Buddhabhūmi-śāstra*, T1530; *Yogācārabhūmi*, T1579).
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

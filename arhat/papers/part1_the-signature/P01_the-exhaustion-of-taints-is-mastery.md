@@ -193,5 +193,5 @@ As the *seam paper*, it meets the Realization axis's "The Approach to the Exhaus
 *Paper:* ARHAT-P01 · 漏盡即自在 · **The Mastery of the Arhat · Part 1 · The Signature**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《長阿含經》T0001、《阿毘達磨俱舍論》T1558）。
+*CBETA collation:* All citations are collated against the CBETA electronic canon (*Saṃyukta-āgama*, T0099; *Dīrgha-āgama*, T0001; *Abhidharmakośa*, T1558).
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures
