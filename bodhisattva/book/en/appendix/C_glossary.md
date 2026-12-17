@@ -25,7 +25,7 @@ Each entry gives: **English rendering — Chinese — Sanskrit romanization — 
 - **All-knowledge / the knowledge of all modes** — 一切智／一切種智 — sarvajñatā / sarvākārajñatā — the buddha's all-penetrating knowing; the aim sought at the arousing of the mind.
 - **The two provisions** — 二資糧 — puṇya-jñāna-saṃbhāra — the provisions of merit and wisdom; what the bodhisattva's mastery, measured by "amassing," amasses without bound.
 - **Three incalculable eons** — 三阿僧祇劫 — asaṃkhyeya-kalpa (asaṃkhyeya) — three stretches of incalculable eons; the length over which the two provisions are amassed.
-- **Turning from the lesser toward the great** — 迴小向大 — (Ch.) — the two-vehicle's turning the heart toward the great vehicle; whether and how, the book does not adjudicate—it belongs to the author's tenet-choice.
+- **Turning from the lesser toward the great** — 迴小向大 — (Ch.) — the two-vehicle's turning the heart toward the great vehicle; whether and how, the book does not adjudicate.
 
 ## III. The Six and Ten Perfections, and the Four Embraces
 
