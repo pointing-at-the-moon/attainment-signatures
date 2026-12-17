@@ -200,5 +200,5 @@ So, holding to P01's frame: "no more becoming" is the signature of the mastery o
 *Paper:* ARHAT-P07 · 不受後有的義理 · **The Mastery of the Arhat · Part 5 · The Worthy and No-More-Becoming**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（巴利底本未收者不署 PTS）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。巴利對應經標經號。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures

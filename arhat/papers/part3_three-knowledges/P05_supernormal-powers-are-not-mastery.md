@@ -172,5 +172,5 @@ So the ultimate eye is the eye of wisdom, not the eye of supernormal power. Howe
 *Paper:* ARHAT-P05 · 神通不是自在 · **The Mastery of the Arhat · Part 3 · The Three Knowledges and Six Powers**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Attainment Signatures（證 自在簽名）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《增壹阿含經》T0125、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（巴利底本未收者不署 PTS）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《增壹阿含經》T0125、《阿毘達磨俱舍論》T1558）。
 *Repository:* https://github.com/pointing-at-the-moon/attainment-signatures
