@@ -166,17 +166,17 @@ This section clears three misreadings adjacent to the thesis, the second bearing
 
 ## 附註
 
-[^1]: 《大智度論》卷第八十八（釋四攝品所引《摩訶般若》四攝經文）, T25n1509_p0679b18. By Nāgārjuna, trans. Kumārajīva. "The bodhisattva-mahāsattvas embrace beings by four matters. Which four? Giving, kind speech, benefiting (beneficial conduct), shared work." The standard list of the four embraces (catuḥ-saṃgraha-vastu). CBETA-verified.
-[^2]: 《大智度論》卷第六十六, T25n1509_p0526c28. Item-by-item gloss of the four; "shared work" = "the bodhisattva teaches and transforms beings, causing them to practise the good and share in what he does … transforming their evil, causing it to share in his own good."
+[^1]: 《大智度論》卷第八十八（釋四攝品所引《摩訶般若》四攝經文）, T25n1509_p0679b17. By Nāgārjuna, trans. Kumārajīva. "The bodhisattva-mahāsattvas embrace beings by four matters. Which four? Giving, kind speech, benefiting (beneficial conduct), shared work." The standard list of the four embraces (catuḥ-saṃgraha-vastu). CBETA-verified.
+[^2]: 《大智度論》卷第六十六, T25n1509_p0526c27. Item-by-item gloss of the four; "shared work" = "the bodhisattva teaches and transforms beings, causing them to practise the good and share in what he does … transforming their evil, causing it to share in his own good."
 [^3]: 《瑜伽師地論》卷第四十三（本地分中菩薩地·攝事品第十五·同事項）, T30n1579_p0532a11. By Maitreya, trans. Xuanzang. The essence of shared work (samānārthatā): "whatever meaning, whatever root of good he exhorts another to take up, in that very meaning, that very root of good, he himself manifestly takes up and trains, equally or to a greater degree. Thus the bodhisattva is of the same undertaking as the other, and so it is called shared work." The body of having-the-same-undertaking. (Note: the chapter on the means of embracing sets the four within nine aspects — essence, all, hard-to-do, all-gates, good-persons, all-kinds, fulfilling-wishes, ease-in-both-worlds, purity — the general statement at T30n1579_p0529c16, fasc. 43.)
 [^4]: 《瑜伽師地論》卷第三十八（菩薩地）, T30n1579_p0504c20. "Only the four embracing-matters are called means … can universally embrace, tame, and ripen beings. Beyond these there is nothing further or greater … first, the drawing-in means; second, the embracing means; third, the leading-in means; fourth, the accompanying means." The four as the complete four means of embracing beings.
 [^5]: 《瑜伽師地論》卷第三十八（菩薩地）, T30n1579_p0504c24. The four assigned to the four means: giving → drawing-in; kind speech → embracing; beneficial conduct → leading-in (drawing out of the unwholesome, settling in the wholesome); shared work → accompanying.
 [^6]: 《大智度論》卷第六十六, T25n1509_p0527a12. "This bodhisattva, by the four embraces, embraces beings and causes them to abide in the ten courses of good — the broad statement of the meaning of the four embraces." The destination of the four's embracing: abiding in the ten courses of good.
 [^7]: 《大方廣佛華嚴經》（八十華嚴）卷第十四（賢首品第十二之一）, T10n0279_p0073a18. Trans. Śikṣānanda. "If one gains the wisdom of well embracing beings, one can accomplish the four embraces; if one can accomplish the four embraces, one gives beings boundless benefit." The four bound directly to boundless benefit for beings.
-[^8]: 《大方廣佛華嚴經》（八十華嚴）卷第三十五（十地品第二十六之二·第三發光地）, T10n0279_p0188c21. "Among the four embraces, this bodhisattva has beneficial conduct predominant; among the ten pāramitās, patience predominant; the rest not unpractised, but according to power and portion." Beneficial conduct predominant at the third, Radiant ground.
+[^8]: 《大方廣佛華嚴經》（八十華嚴）卷第三十五（十地品第二十六之二·第三發光地）, T10n0279_p0188c20. "Among the four embraces, this bodhisattva has beneficial conduct predominant; among the ten pāramitās, patience predominant; the rest not unpractised, but according to power and portion." Beneficial conduct predominant at the third, Radiant ground.
 [^9]: 《大方廣佛華嚴經》（八十華嚴）卷第三十六（十地品第二十六之三·第四焰慧地）, T10n0279_p0190b28. "Among the four embraces, this bodhisattva has shared work predominant; among the ten pāramitās, vigour predominant; the rest not unpractised, but according to power and portion." Shared work predominant at the fourth, Blazing ground. The four predominate by ground in succession (beneficial conduct at the third → shared work at the fourth).
-[^10]: 《大方廣佛華嚴經》（八十華嚴）卷第六十（入法界品第三十九之一）, T10n0279_p0323c16. "The great bodhisattvas have the eye of pure knowing … able by the four embraces to embrace beings; the great śrāvakas cannot see the Tathāgata's spiritual power, nor the host of bodhisattvas." The bodhisattva's realm of the four embraces, seen only by the eye of pure knowing, not by the śrāvaka. (Note: this belongs to the vein of "the difference of bodhisattva and śrāvaka realms," not a predominance-by-ground passage, see §V.)
-[^11]: 《瑜伽師地論》卷第四十三（菩薩地·攝事品第十五·同事項）, T30n1579_p0532a11 (same shared-work section as [^3], continuing its sequel). "The beings he matures, knowing this bodhisattva's cultivation of shared work, become firm and settled, without regress, in their own taking-up of the roots of good … Nor … can another rebuke him: you yourself cannot train in the good, how do you so earnestly exhort others…" The efficacy of shared work: being of the same undertaking, un-rebukable, the one matured seeing it and becoming firm without regress.
+[^10]: 《大方廣佛華嚴經》（八十華嚴）卷第六十（入法界品第三十九之一）, T10n0279_p0323c13. "The great bodhisattvas have the eye of pure knowing … able by the four embraces to embrace beings; the great śrāvakas cannot see the Tathāgata's spiritual power, nor the host of bodhisattvas." The bodhisattva's realm of the four embraces, seen only by the eye of pure knowing, not by the śrāvaka. (Note: this belongs to the vein of "the difference of bodhisattva and śrāvaka realms," not a predominance-by-ground passage, see §V.)
+[^11]: 《瑜伽師地論》卷第四十三（菩薩地·攝事品第十五·同事項）, T30n1579_p0532a14 (same shared-work section as [^3], continuing its sequel). "The beings he matures, knowing this bodhisattva's cultivation of shared work, become firm and settled, without regress, in their own taking-up of the roots of good … Nor … can another rebuke him: you yourself cannot train in the good, how do you so earnestly exhort others…" The efficacy of shared work: being of the same undertaking, un-rebukable, the one matured seeing it and becoming firm without regress.
 
 ## 參考文獻
 
@@ -194,17 +194,17 @@ This section clears three misreadings adjacent to the thesis, the second bearing
 
 | Citation | Source | CBETA id |
 |---|---|---|
-| The four listed (giving · kind speech · benefiting · shared work) | Mahāprajñāpāramitā-śāstra, fasc. 88 | T25n1509_p0679b18 |
-| Item-by-item gloss · shared work = causing to share in his own good | Mahāprajñāpāramitā-śāstra, fasc. 66 | T25n1509_p0526c28 |
+| The four listed (giving · kind speech · benefiting · shared work) | Mahāprajñāpāramitā-śāstra, fasc. 88 | T25n1509_p0679b17 |
+| Item-by-item gloss · shared work = causing to share in his own good | Mahāprajñāpāramitā-śāstra, fasc. 66 | T25n1509_p0526c27 |
 | The nine aspects embracing the four (general statement) | Yogācārabhūmi, fasc. 43, chapter on the means of embracing | T30n1579_p0529c16 |
-| Essence of shared work = same undertaking · efficacy un-rebukable, roots of good without regress | Yogācārabhūmi, fasc. 43, shared-work section | T30n1579_p0532a11 |
+| Essence of shared work = same undertaking · efficacy un-rebukable, roots of good without regress | Yogācārabhūmi, fasc. 43, shared-work section | T30n1579_p0532a11、T30n1579_p0532a14 |
 | The four as the four means of embracing · beyond which nothing further or greater | Yogācārabhūmi, fasc. 38, Bodhisattva-ground | T30n1579_p0504c20 |
 | The four assigned to the four means (giving drawing-in · kind speech embracing · beneficial conduct leading-in · shared work accompanying) | Yogācārabhūmi, fasc. 38, Bodhisattva-ground | T30n1579_p0504c24 |
 | The four causing beings to abide in the ten courses of good | Mahāprajñāpāramitā-śāstra, fasc. 66 | T25n1509_p0527a12 |
 | The wisdom of well embracing beings → accomplishing the four → boundless benefit | Avataṃsaka, fasc. 14, Worthy-Head | T10n0279_p0073a18 |
-| Beneficial conduct predominant at the third, Radiant ground | Avataṃsaka, fasc. 35, Ten Grounds | T10n0279_p0188c21 |
+| Beneficial conduct predominant at the third, Radiant ground | Avataṃsaka, fasc. 35, Ten Grounds | T10n0279_p0188c20 |
 | Shared work predominant at the fourth, Blazing ground | Avataṃsaka, fasc. 36, Ten Grounds | T10n0279_p0190b28 |
-| The bodhisattva's realm of the four embraces seen only by the eye of pure knowing · the śrāvaka cannot see | Avataṃsaka, fasc. 60, Entry into the Dharma-Realm | T10n0279_p0323c16 |
+| The bodhisattva's realm of the four embraces seen only by the eye of pure knowing · the śrāvaka cannot see | Avataṃsaka, fasc. 60, Entry into the Dharma-Realm | T10n0279_p0323c13 |
 
 ## 系列論文交叉引用索引
 

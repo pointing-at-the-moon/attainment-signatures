@@ -157,13 +157,13 @@ As the *seam paper*, it meets the Realization axis's BODHI-P01, "Not a Continuat
 ## 附註
 
 [^1]: *Yogācārabhūmi*, fascicle 35, Bodhisattva-ground, "Chapter on the Arising of the Mind," T30n1579_p0480b25. By Maitreya, trans. Xuanzang. "The arising of the mind has the first right vow for its nature … once aroused, counted among the bodhisattvas of the Great Vehicle … the root of unsurpassed awakening." Read on its mastery-face: the bodhisattva's standing (the ground of mastery) rests on arising. CBETA-verified.
-[^2]: *Avataṃsaka* (80-fascicle), fascicle 16, "Ten Abodes," the Abode of Arousing the Mind, T10n0279_p0084a26. Trans. Śikṣānanda. Seeing a buddha / hearing the Dharma (or seeing beings' suffering), "arousing the mind of awakening, seeking omniscience" — what is sought is a buddha's omniscience (mastery's ultimate bearing).
+[^2]: *Avataṃsaka* (80-fascicle), fascicle 16, "Ten Abodes," the Abode of Arousing the Mind, T10n0279_p0084a29. Trans. Śikṣānanda. Seeing a buddha / hearing the Dharma (or seeing beings' suffering), "arousing the mind of awakening, seeking omniscience" — what is sought is a buddha's omniscience (mastery's ultimate bearing).
 [^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 26, T25n1509_p0256c16. By Nāgārjuna, trans. Kumārajīva. "Compassion is the root of the buddha-path … though long due for nirvāṇa he does not take its realization." The pivot clause for the bodhisattva's mastery's signature (see 3.2).
 [^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 23, T25n1509_p0235b21. "Fully contemplating yet not realizing … does not fall to the śrāvaka ground." The bodhisattva holds the vow and does not take, where a realization could be taken.
-[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 18, T25n1509_p0195c27. "Passing the grounds of śrāvaka and pratyekabuddha and entering the bodhisattva position … (the two vehicles) at first arising sought only to escape suffering; the bodhisattva from first arising makes great vows, has great compassion." The dividing cut falls at the first arising.
-[^6]: *Avataṃsaka* (80-fascicle), fascicle 37, "Ten Grounds," seventh Far-Reaching Ground, T10n0279_p0197b11. The prince-simile: "at the first arising of the mind, surpassing all śrāvakas and pratyekabuddhas … though he practises the real-limit, he does not realize it." Surpassing from the start (by lineage, not own power), and not-realizing at the real-limit.
-[^7]: *Yogācārabhūmi*, fascicle 35, "Chapter on Lineage," T30n1579_p0478c12. Twofold lineage (naturally-abiding / developed); "the bodhisattva-lineage … surpasses all śrāvakas and pratyekabuddhas … can realize the purity of the cognitive obstruction." The bodhisattva's mastery severs the cognitive obstruction too — a different category from the arhat's (afflictive only).
-[^8]: *Yogācārabhūmi*, fascicle 35, "Chapter on the Arising of the Mind," T30n1579_p0480c06. The right vow of first arising "is first and unsurpassed among all right vows seeking the worldly and world-transcending good … arising is the outflow of compassion."
+[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 18, T25n1509_p0195c05、T25n1509_p0195c28. "Passing the grounds of śrāvaka and pratyekabuddha and entering the bodhisattva position … (the two vehicles) at first arising sought only to escape suffering; the bodhisattva from first arising makes great vows, has great compassion." The dividing cut falls at the first arising.
+[^6]: *Avataṃsaka* (80-fascicle), fascicle 37, "Ten Grounds," seventh Far-Reaching Ground, T10n0279_p0197b13. The prince-simile: "at the first arising of the mind, surpassing all śrāvakas and pratyekabuddhas … though he practises the real-limit, he does not realize it." Surpassing from the start (by lineage, not own power), and not-realizing at the real-limit.
+[^7]: *Yogācārabhūmi*, fascicle 35, "Chapter on Lineage," T30n1579_p0478c12. Twofold lineage (naturally-abiding / developed); "surpasses all śrāvakas and pratyekabuddhas … the bodhisattva-lineage … can realize the purity of the cognitive obstruction." The bodhisattva's mastery severs the cognitive obstruction too — a different category from the arhat's (afflictive only).
+[^8]: *Yogācārabhūmi*, fascicle 35, "Chapter on the Arising of the Mind," T30n1579_p0480c10. The right vow of first arising "is first and unsurpassed among all right vows seeking the worldly and world-transcending good … arising is the outflow of compassion."
 [^9]: *Avataṃsaka* (80-fascicle), fascicle 16, "Merit of the First Arising of the Mind," T10n0279_p0089b01. The merit of first arising surpasses "teaching beings to win the stream-enterer's … arhat's fruit, the pratyekabuddha-way" by more than a hundred-thousandfold; the buddhas' first arising is "so that the lineage of the Tathāgata not be cut off" — marking the independent bearing of the bodhisattva's mastery.
 
 ## 參考文獻
@@ -183,13 +183,13 @@ As the *seam paper*, it meets the Realization axis's BODHI-P01, "Not a Continuat
 | Citation | Source | CBETA id |
 |---|---|---|
 | Arising has the first right vow for its nature · counted among the bodhisattvas · root of awakening | Yogācārabhūmi, fasc. 35, Arising-of-Mind | T30n1579_p0480b25 |
-| Abode of Arousing the Mind: arousing bodhicitta, seeking omniscience | Avataṃsaka, fasc. 16, Ten Abodes | T10n0279_p0084a26 |
+| Abode of Arousing the Mind: arousing bodhicitta, seeking omniscience | Avataṃsaka, fasc. 16, Ten Abodes | T10n0279_p0084a29 |
 | Compassion the root of the buddha-path · long due for nirvāṇa yet not taking | Mahāprajñāpāramitā-śāstra, fasc. 26 | T25n1509_p0256c16 |
 | Fully contemplating yet not realizing · not falling to the śrāvaka ground | Mahāprajñāpāramitā-śāstra, fasc. 23 | T25n1509_p0235b21 |
-| Passing the two vehicles' grounds, entering the bodhisattva position · diverging at first arising | Mahāprajñāpāramitā-śāstra, fasc. 18 | T25n1509_p0195c27 |
-| Prince-simile: surpassing at first arising (by lineage) · practising the real-limit yet not realizing | Avataṃsaka, fasc. 37, Ten Grounds (7th) | T10n0279_p0197b11 |
+| Passing the two vehicles' grounds, entering the bodhisattva position · diverging at first arising | Mahāprajñāpāramitā-śāstra, fasc. 18 | T25n1509_p0195c05、T25n1509_p0195c28 |
+| Prince-simile: surpassing at first arising (by lineage) · practising the real-limit yet not realizing | Avataṃsaka, fasc. 37, Ten Grounds (7th) | T10n0279_p0197b13 |
 | Twofold lineage · bodhisattva-lineage supreme · realizing the cognitive obstruction's purity | Yogācārabhūmi, fasc. 35, Lineage | T30n1579_p0478c12 |
-| First arising's right vow first and unsurpassed · arising the outflow of compassion | Yogācārabhūmi, fasc. 35, Arising-of-Mind | T30n1579_p0480c06 |
+| First arising's right vow first and unsurpassed · arising the outflow of compassion | Yogācārabhūmi, fasc. 35, Arising-of-Mind | T30n1579_p0480c10 |
 | Merit of first arising surpassing teaching beings to the four fruits · so the Tathāgata-lineage not be cut off | Avataṃsaka, fasc. 16, Merit of First Arising | T10n0279_p0089b01 |
 
 ## 系列論文交叉引用索引
