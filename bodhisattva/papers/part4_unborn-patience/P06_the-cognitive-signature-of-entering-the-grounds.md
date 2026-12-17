@@ -143,7 +143,7 @@ This section clears three misreadings adjacent to the thesis, the second bearing
 ## 附註
 
 [^1]: 《大方廣佛華嚴經》（八十華嚴）卷第三十八（十地品第二十六之五·第八不動地）, T10n0279_p0199a09. Trans. Śikṣānanda. "Apart from all discriminating thought of mind, will, and consciousness, grasping nothing, like empty space, entering all dharmas as having the nature of empty space — this is called gaining the forbearance of non-arising. Sons of the Buddha! The bodhisattva, accomplishing this forbearance, immediately enters the eighth, Immovable ground." The content of the forbearance (entering all dharmas as the nature of empty space) + accomplishing it, one enters the eighth, Immovable ground. CBETA-verified.
-[^2]: 《大智度論》卷第六（釋初品中）, T25n1509_p0097c02. By Nāgārjuna, trans. Kumārajīva. "Extinguishing all conceptual elaboration, the path of words cut off, deeply entering the Buddha's Dharma, the mind penetrating without obstruction, immovable and irreversible — this is named the forbearance of non-arising, the first gate aiding the buddha-path." The essence of the forbearance (the mind penetrating without obstruction · immovable and irreversible) + the first gate aiding the buddha-path.
+[^2]: 《大智度論》卷第五（釋初品中）, T25n1509_p0097c02. By Nāgārjuna, trans. Kumārajīva. "Extinguishing all conceptual elaboration, the path of words cut off, deeply entering the Buddha's Dharma, the mind penetrating without obstruction, immovable and irreversible — this is named the forbearance of non-arising, the first gate aiding the buddha-path." The essence of the forbearance (the mind penetrating without obstruction · immovable and irreversible) + the first gate aiding the buddha-path.
 [^3]: 《大智度論》卷第二十七（釋初品中）, T25n1509_p0263c02. "If the bodhisattva can contemplate all dharmas as neither arising nor ceasing, neither not-arising nor not-ceasing, neither both nor not-both … single-mindedly accepting and bearing the wisdom of true reality used by all the buddhas of the ten directions, which nothing can break and nothing can move — this is named the forbearance of non-arising." The contemplation of the forbearance (contemplating all dharmas as neither arising nor ceasing · the four-fold negation) + its essence (accepting and bearing the wisdom of true reality nothing can break or move).
 [^4]: 《大智度論》卷第二十七（釋初品中）, T25n1509_p0263c06 (continuing the sequel of [^3]). "The forbearance of non-arising is just the irreversible stage (avaivartika)." The forbearance of non-arising is just the avaivartika (irreversible) stage — tied to the stage of non-regress without fixing a definite ground (the ground-dispute see §V; this anchor is also the basis for P07's irreversibility).
 
@@ -152,7 +152,7 @@ This section clears three misreadings adjacent to the thesis, the second bearing
 ### 一、佛教原典
 
 - *Avataṃsaka-sūtra* (大方廣佛華嚴經, 80-fasc.). Trans. Śikṣānanda. T10, no. 0279. Fasc. 38 (Ten Grounds · the eighth, Immovable ground · the content of the forbearance · accomplishing it one enters the eighth ground).
-- *Mahāprajñāpāramitā-śāstra* (大智度論). By Nāgārjuna, trans. Kumārajīva. T25, no. 1509. Fasc. 6 (the essence of the forbearance · the first gate aiding the buddha-path); fasc. 27 (the contemplation of the forbearance · the four-fold negation · accepting and bearing the wisdom of true reality · just the irreversible stage).
+- *Mahāprajñāpāramitā-śāstra* (大智度論). By Nāgārjuna, trans. Kumārajīva. T25, no. 1509. Fasc. 5 (the essence of the forbearance · the first gate aiding the buddha-path); fasc. 27 (the contemplation of the forbearance · the four-fold negation · accepting and bearing the wisdom of true reality · just the irreversible stage).
 
 ### 二、現代學術著作
 
@@ -163,7 +163,7 @@ This section clears three misreadings adjacent to the thesis, the second bearing
 | Citation | Source | CBETA id |
 |---|---|---|
 | Content of the forbearance (apart from discriminating thought of mind/will/consciousness · entering all dharmas as the nature of empty space) · accomplishing it, one enters the eighth Immovable ground | Avataṃsaka, fasc. 38, Ten Grounds, eighth ground | T10n0279_p0199a09 |
-| Essence of the forbearance (the mind penetrating without obstruction · immovable and irreversible) · the first gate aiding the buddha-path | Mahāprajñāpāramitā-śāstra, fasc. 6 | T25n1509_p0097c02 |
+| Essence of the forbearance (the mind penetrating without obstruction · immovable and irreversible) · the first gate aiding the buddha-path | Mahāprajñāpāramitā-śāstra, fasc. 5 | T25n1509_p0097c02 |
 | Contemplation of the forbearance (contemplating all dharmas as neither arising nor ceasing · four-fold negation) · accepting the wisdom of true reality nothing can break or move | Mahāprajñāpāramitā-śāstra, fasc. 27 | T25n1509_p0263c02 |
 | The forbearance of non-arising is just the irreversible stage (avaivartika · no fixed ground) | Mahāprajñāpāramitā-śāstra, fasc. 27 | T25n1509_p0263c06 |
 
