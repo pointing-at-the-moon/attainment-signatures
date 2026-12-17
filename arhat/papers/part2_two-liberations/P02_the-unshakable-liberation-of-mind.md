@@ -140,7 +140,7 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 **⚠️ Correction three: this paper takes no side on, and does not unfold, "whether the arhat actually regresses."** It takes the "regressible / non-regressible" contrast of the six lineages only to sharpen the unshakable (3.3); "whether the arhat actually regresses," "what the regressor regresses from (pleasant abiding or the fruit)," are school battlegrounds, special arguments touching the substance of severing defilement, beyond this paper's theme of mastery. The paper marks them as-is as school distinctions and suspends them; the reader should not take it as having taken a position on regression. The establishment of the unshakable does not hang on adjudicating "whether the regressible type actually regresses" — even were that dispute unsettled, the unshakable aspect of "no condition for falling back" stands on its own by explicit scripture (the citation in 2.2).
 
-**⚠️ Correction four: this paper is confined to the "liberation of mind" side and does not cross into the discrimination of "liberation by wisdom / liberation both-ways."** Part 2 sets up liberation of mind and liberation by wisdom; this paper takes the highest aspect of liberation of mind (the unshakable). The distinction of liberation by wisdom from liberation both-ways (wisdom only / also cessation-attainment) belongs to the next paper, P03, and is not stated here. Do not take this paper's "unshakable liberation of mind" as already containing the full discrimination of the two liberations — it says only "the through-to-the-bottom of liberation of mind is the unshakable," not "how liberation by wisdom and liberation both-ways divide."
+**⚠️ Correction four: this paper is confined to the "liberation of mind" side and does not cross into the discrimination of liberation by wisdom / liberation both-ways.** Part 2 sets up liberation of mind and liberation by wisdom; this paper takes the highest aspect of liberation of mind (the unshakable). The distinction of liberation by wisdom from liberation both-ways (wisdom only / also cessation-attainment) belongs to the next paper, P03, and is not stated here. Do not take this paper's "unshakable liberation of mind" as already containing the full discrimination of the two liberations — it says only "the through-to-the-bottom of liberation of mind is the unshakable," not "how liberation by wisdom and liberation both-ways divide."
 
 ## VI. Conclusion
 
@@ -154,14 +154,14 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 ## 附註
 
-[^1]: *Saṃyukta-āgama*, fascicle 2, T02n0099_p0010c15. The twofold-liberation 定型句: "attaining the exhaustion of taints, the taintless, liberated in mind and liberated by wisdom, in this very life knowing and realizing for oneself, dwelling in fullness," followed by the self-verification 定型句. Continuing ARHAT-P01 §2.3.
+[^1]: *Saṃyukta-āgama*, fascicle 2, T02n0099_p0010c14. The twofold-liberation 定型句: "attaining the exhaustion of taints, the taintless, liberated in mind and liberated by wisdom, in this very life knowing and realizing for oneself, dwelling in fullness," followed by the self-verification 定型句. Continuing ARHAT-P01 §2.3.
 [^2]: *Abhidharmakośa*, fascicle 25 (Chapter on the Noble Persons, part 4), T29n1558_p0129b02. "The unshakable lineage-nature is called the last; just this is named the unshakable liberation of mind, because it is without falling-back and is liberation of mind. It is also named the time-independent liberation, because it does not wait on the occasion and is liberation. That is, samādhi manifests at will, not waiting on the conjunction of favorable conditions." The śāstric definition of the unshakable (without falling-back, not waiting on time). By Vasubandhu, trans. Xuanzang.
 [^3]: *Abhidharmakośa*, fascicle 25, T29n1558_p0130a22. The śāstra citing scripture: "the unshakable liberation of mind is realized with the body; I definitely declare there is no cause or condition for falling back from it." Proving the unshakable's "no condition for regression."
 [^4]: *Madhyama-āgama*, fascicle 15 (the simile of the seven treasures), T01n0026_p0520b05. "A monk or nun has the unshakable liberation of mind as the named jewel-treasure … accomplishing it, can abandon evil and cultivate the good." Figuring the unshakable's supreme preciousness by the monarch's seven treasures.
 [^5]: *Madhyama-āgama*, fascicle 29, T01n0026_p0614c26. Verse: "the unshakable liberation of mind: all the fetters of being exhausted." The unshakable concluding the fetters-of-being exhausted.
 [^6]: *Abhidharmakośa*, fascicle 25, T29n1558_p0129a21. Verse: "Arhats are of six kinds — the regressible through to the unshakable; the first five arise from faith-following, named together the time-dependent liberation; the last is the time-independent liberation, arising from the prior view-attained." The six lineage-kinds (first five time-dependent, sixth unshakable).
-[^7]: *Abhidharmakośa*, fascicle 25, T29n1558_p0129a26. Glossing the name "time-dependent": "the occasion-cherishing liberation of mind, constantly cherished-and-guarded … must wait on the occasion to be liberation … waiting on requisites, health, a place, and other favorable conditions to come together at the occasion before entering concentration." The first five lineages' aspect of waiting-on-conditions and fear-of-regression.
-[^8]: *Abhidharmakośa*, fascicle 25, T29n1558_p0129b05. "By way of the temporary and the final liberation, the names time-dependent and time-independent are set up, because there is a time of possible regression and a time of no regression; this arises from the view-attained nature in the trainee stage." Setting the two names by presence or absence of regression.
+[^7]: *Abhidharmakośa*, fascicle 25, T29n1558_p0129a27. Glossing the name "time-dependent": "the occasion-cherishing liberation of mind, constantly cherished-and-guarded … must wait on the occasion to be liberation … waiting on requisites, health, a place, and other favorable conditions to come together at the occasion before entering concentration." The first five lineages' aspect of waiting-on-conditions and fear-of-regression.
+[^8]: *Abhidharmakośa*, fascicle 25, T29n1558_p0129b06. "By way of the temporary and the final liberation, the names time-dependent and time-independent are set up, because there is a time of possible regression and a time of no regression; this arises from the view-attained nature in the trainee stage." Setting the two names by presence or absence of regression.
 
 ## 參考文獻
 
@@ -179,14 +179,14 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 | Citation | Source | CBETA id |
 |---|---|---|
-| Twofold-liberation 定型句 · liberation of mind and wisdom (continuing the prior paper) | Saṃyukta-āgama, fasc. 2 | T02n0099_p0010c15 |
+| Twofold-liberation 定型句 · liberation of mind and wisdom (continuing the prior paper) | Saṃyukta-āgama, fasc. 2 | T02n0099_p0010c14 |
 | Śāstric definition of the unshakable liberation of mind · without falling-back · not waiting on time | Kośa, fasc. 25 | T29n1558_p0129b02 |
 | Śāstra citing scripture · the unshakable realized with the body · no condition for falling back | Kośa, fasc. 25 | T29n1558_p0130a22 |
 | The unshakable liberation of mind as the named jewel-treasure (seven-treasures simile) | Madhyama-āgama, fasc. 15 | T01n0026_p0520b05 |
 | Verse · the unshakable liberation of mind · all the fetters of being exhausted | Madhyama-āgama, fasc. 29 | T01n0026_p0614c26 |
 | Six kinds of arhat · first five time-dependent · sixth unshakable | Kośa, fasc. 25 | T29n1558_p0129a21 |
-| Gloss on time-dependent · occasion-cherishing liberation · waiting on conditions to enter concentration | Kośa, fasc. 25 | T29n1558_p0129a26 |
-| Setting the time-dependent / time-independent names by presence or absence of regression | Kośa, fasc. 25 | T29n1558_p0129b05 |
+| Gloss on time-dependent · occasion-cherishing liberation · waiting on conditions to enter concentration | Kośa, fasc. 25 | T29n1558_p0129a27 |
+| Setting the time-dependent / time-independent names by presence or absence of regression | Kośa, fasc. 25 | T29n1558_p0129b06 |
 
 ## 系列論文交叉引用索引
 

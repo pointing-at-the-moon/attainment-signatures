@@ -80,9 +80,9 @@ The Āgama's definition of liberation both-ways the *Saṃyukta-āgama*, fascicl
 
 The two kinds are not a distinction of theory but a coexistence recorded in scripture. *Madhyama-āgama*, fascicle 29 (Śāriputra's question on the five hundred monks):
 
-> [Śāriputra asked:] Of these five hundred monks, how many have gained liberation both-ways? how many liberation by wisdom? The World-Honored One said: "Śāriputra! Of these five hundred monks, ninety have gained the threefold-knowledge penetration, ninety have gained liberation both-ways, the rest have gained liberation by wisdom."[^6]
+> [Śāriputra asked:] Of these five hundred monks, … how many have gained liberation both-ways? how many liberation by wisdom? The World-Honored One said: "Śāriputra! Of these five hundred monks, ninety have gained the threefold-knowledge penetration, ninety have gained liberation both-ways, the rest have gained liberation by wisdom."[^6]
 
-The Buddha himself records, within one pure community ("without branch or leaf, pure and true"), the coexistence of the two kinds, liberated-both-ways and liberated-by-wisdom. The two kinds are within one "pure and true" assembly — showing the two alike pure and final, with no suspicion of higher and lower. This coexistence appears again in the standard classification of "the nine adepts." *Madhyama-āgama*, fascicle 30 (the Field-of-Merit):
+The Buddha himself records, within one pure community ("without branch or leaf" (T01n0026_p0610b26), "pure and true" (T01n0026_p0610b27)), the coexistence of the two kinds, liberated-both-ways and liberated-by-wisdom. The two kinds are within one "pure and true" assembly — showing the two alike pure and final, with no suspicion of higher and lower. This coexistence appears again in the standard classification of "the nine adepts." *Madhyama-āgama*, fascicle 30 (the Field-of-Merit):
 
 > What are the nine adepts? The reflective, the advancing, the unshakable, the regressible, the non-regressible, the guarding … the liberated by wisdom, the liberated both-ways — these are the nine adepts.[^7]
 
@@ -155,12 +155,12 @@ So, holding to P01's frame: the two kinds' exhaustion-signature is one and the s
 ## 附註
 
 [^1]: *Abhidharmakośa*, fascicle 25 (Chapter on the Noble Persons, part 4), T29n1558_p0131c10. Verse: "Both-ways by gaining cessation; the rest, liberation by wisdom." Commentary: "Those arhats who have gained cessation-attainment are named liberated both-ways, because by the power of wisdom and concentration they are liberated from the hindrance of defilement and the hindrance to liberation. The rest, who have not gained cessation-attainment, are named liberated by wisdom, because by the power of wisdom alone they are liberated from the hindrance of defilement." The śāstric formal definition of the two kinds. By Vasubandhu, trans. Xuanzang.
-[^2]: *Abhidharmakośa*, fascicle 25, T29n1558_p0131b27. "By gaining cessation-attainment the name 'realized with the body' is set up … by the difference in liberation the latter two are set up: by the removal of the hindrance of defilement through wisdom alone, 'liberated by wisdom'; by the removal of the hindrance to liberation through also gaining concentration, 'liberated both-ways.'" The two kinds set up by the "difference in liberation (from hindrance)."
-[^3]: *Madhyama-āgama*, fascicle 24 (Causation chapter, the Mahānidāna), T01n0026_p0582a16. "Knowing the seven stations of consciousness and the two bases as they really are, the mind undefiled, liberated — this monk is called an arhat, named liberated by wisdom. Furthermore … there are the eight liberations." Liberation by wisdom accomplished in wisdom, not awaiting the eight liberations (listed below).
+[^2]: *Abhidharmakośa*, fascicle 25, T29n1558_p0131b25. "By gaining cessation-attainment the name 'realized with the body' is set up … by the difference in liberation the latter two are set up: by the removal of the hindrance of defilement through wisdom alone, 'liberated by wisdom'; by the removal of the hindrance to liberation through also gaining concentration, 'liberated both-ways.'" The two kinds set up by the "difference in liberation (from hindrance)."
+[^3]: *Madhyama-āgama*, fascicle 24 (Causation chapter, the Mahānidāna), T01n0026_p0582a15. "Knowing the seven stations of consciousness and the two bases as they really are, the mind undefiled, liberated — this monk is called an arhat, named liberated by wisdom. Furthermore … there are the eight liberations." Liberation by wisdom accomplished in wisdom, not awaiting the eight liberations (listed below).
 [^4]: *Madhyama-āgama*, fascicle 24 (the Mahānidāna), T01n0026_p0582a17. The listing of the eight liberations: "Having form, one contemplates form — the first … the pure liberation, realized with the body and dwelt in fully — the third …" The content of the concentrative bodily realization added by the liberated-both-ways.
-[^5]: *Saṃyukta-āgama*, fascicle 33 (sūtra 654, Mahānāma's question), T02n0099_p0240a12. "The eight liberations fully realized with the body, and by wisdom-vision the taints severed and known … called an arhat liberated both-ways." Liberation both-ways = the eight liberations realized with the body (concentration) together with the taints severed and known (wisdom).
-[^6]: *Madhyama-āgama*, fascicle 29 (Śāriputra's question on the five hundred monks), T01n0026_p0610b23. The Buddha records: "Of these five hundred monks, ninety have gained the threefold-knowledge penetration, ninety have gained liberation both-ways, the rest have gained liberation by wisdom." The two kinds coexisting within one assembly "pure and true, without branch or leaf."
-[^7]: *Madhyama-āgama*, fascicle 30 (the Field-of-Merit), T01n0026_p0616a18. The standard classification of the nine adepts, gathering liberation-by-wisdom and liberation-both-ways in apposition as adepts.
+[^5]: *Saṃyukta-āgama*, fascicle 33 (sūtra 654, Mahānāma's question), T02n0099_p0240a11. "The eight liberations fully realized with the body, and by wisdom-vision the taints severed and known … called an arhat liberated both-ways." Liberation both-ways = the eight liberations realized with the body (concentration) together with the taints severed and known (wisdom).
+[^6]: *Madhyama-āgama*, fascicle 29 (Śāriputra's question on the five hundred monks), T01n0026_p0610b23. The Buddha records: "Of these five hundred monks, ninety have gained the threefold-knowledge penetration, ninety have gained liberation both-ways, the rest have gained liberation by wisdom." The two kinds coexisting within one assembly "without branch or leaf" (T01n0026_p0610b26), "pure and true" (T01n0026_p0610b27).
+[^7]: *Madhyama-āgama*, fascicle 30 (the Field-of-Merit), T01n0026_p0616a17. The standard classification of the nine adepts, gathering liberation-by-wisdom and liberation-both-ways in apposition as adepts.
 [^8]: *Saṃyukta-āgama*, fascicle 26 (sūtra 653), T02n0099_p0183b06. "If a monk has the five faculties superior, keen, and fulfilled, he gains the arhat liberated-in-both-parts. If soft or weak, the body-witness …" The noble stations divided by the keen-dull faculties — the two kinds' division hanging on faculties and concentration, not the depth of exhaustion.
 
 ## 參考文獻
@@ -180,12 +180,12 @@ So, holding to P01's frame: the two kinds' exhaustion-signature is one and the s
 | Citation | Source | CBETA id |
 |---|---|---|
 | Śāstric definition of liberation both-ways and by wisdom (cessation / wisdom-only · hindrance of defilement and to liberation) | Kośa, fasc. 25 | T29n1558_p0131c10 |
-| By the difference in liberation the latter two are set up · the name realized-with-the-body · removal of the two hindrances | Kośa, fasc. 25 | T29n1558_p0131b27 |
-| Liberation by wisdom accomplished in wisdom · not awaiting the eight liberations (the Mahānidāna) | Madhyama-āgama, fasc. 24 | T01n0026_p0582a16 |
+| By the difference in liberation the latter two are set up · the name realized-with-the-body · removal of the two hindrances | Kośa, fasc. 25 | T29n1558_p0131b25 |
+| Liberation by wisdom accomplished in wisdom · not awaiting the eight liberations (the Mahānidāna) | Madhyama-āgama, fasc. 24 | T01n0026_p0582a15 |
 | The listing of the eight liberations · the pure liberation realized with the body | Madhyama-āgama, fasc. 24 | T01n0026_p0582a17 |
-| Liberation both-ways · the eight liberations realized with the body and the taints severed and known (Mahānāma) | Saṃyukta-āgama, fasc. 33 | T02n0099_p0240a12 |
+| Liberation both-ways · the eight liberations realized with the body and the taints severed and known (Mahānāma) | Saṃyukta-āgama, fasc. 33 | T02n0099_p0240a11 |
 | The Buddha records five hundred monks · ninety liberated both-ways · the rest by wisdom | Madhyama-āgama, fasc. 29 | T01n0026_p0610b23 |
-| The nine adepts · liberation by wisdom and both-ways in apposition | Madhyama-āgama, fasc. 30 | T01n0026_p0616a18 |
+| The nine adepts · liberation by wisdom and both-ways in apposition | Madhyama-āgama, fasc. 30 | T01n0026_p0616a17 |
 | The noble stations by keen-dull faculties · liberated-in-both-parts · body-witness | Saṃyukta-āgama, fasc. 26 | T02n0099_p0183b06 |
 
 ## 系列論文交叉引用索引
