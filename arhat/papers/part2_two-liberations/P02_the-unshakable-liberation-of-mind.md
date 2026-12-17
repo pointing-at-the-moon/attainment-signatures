@@ -22,7 +22,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract
 
-Continuing the frame of "The Exhaustion of Taints Is Mastery" (mastery is the signature of exhaustion), this paper enters Part 2, "Liberation of Mind and Liberation by Wisdom," to treat the highest aspect of the liberation of mind — the *unshakable* (*akuppā*). The prior paper held mastery to be the unobstructedness of "nothing left to bind"; this paper presses further: can that unobstructedness be shaken, can it be lost? Scripture's answer is "unshakable." The thesis: "unshakable" is not a further merit alongside mastery but the *completeness* of mastery — a liberation that can still be lost is a liberation not yet through to the bottom; only when "there is no cause or condition that could make it fall back" is liberation full, and so scripture makes "the unshakable liberation of mind" a monk's "named jewel-treasure" and the verse-conclusion of "all the fetters of being exhausted." The argument runs in three layers: liberation of mind and liberation by wisdom are the twofold-liberation 定型句 of the exhaustion of taints (continuing the prior paper's 2.3), and "unshakable" is the highest of their qualifiers; the śāstra glosses "unshakable" by "the unshakable lineage-nature" and "the time-independent liberation" — not waiting on favorable conditions, not waiting on the occasion, samādhi manifesting at will, because there is no falling-back; and the sense of "unshakable" shows only against the contrast of "time-dependent, retrievable-and-losable" liberation, so the paper touches the six kinds of arhat only to sharpen the unshakable, not as a full doxography. Conclusion: the unshakable is the *floor* of mastery — if mastery can fall back, bondage still remains; only the unshakable is the consummation of the mastery of exhaustion.
+Continuing the frame of "The Exhaustion of Taints Is Mastery" (mastery is the signature of exhaustion), this paper enters Part 2, "Liberation of Mind and Liberation by Wisdom," to treat the highest aspect of the liberation of mind — the *unshakable* (*akuppā*). The prior paper held mastery to be the unobstructedness of "nothing left to bind"; this paper presses further: can that unobstructedness be shaken, can it be lost? Scripture's answer is "unshakable." The thesis: "unshakable" is not a further merit alongside mastery but the *completeness* of mastery — a liberation that can still be lost is a liberation not yet through to the bottom; only when "there is no cause or condition that could make it fall back" is liberation full, and so scripture makes "the unshakable liberation of mind" a monk's "named jewel-treasure" and the verse-conclusion of "all the fetters of being exhausted." The argument runs in three layers: liberation of mind and liberation by wisdom are the twofold-liberation formula of the exhaustion of taints (continuing the prior paper's 2.3), and "unshakable" is the highest of their qualifiers; the śāstra glosses "unshakable" by "the unshakable lineage-nature" and "the time-independent liberation" — not waiting on favorable conditions, not waiting on the occasion, samādhi manifesting at will, because there is no falling-back; and the sense of "unshakable" shows only against the contrast of "time-dependent, retrievable-and-losable" liberation, so the paper touches the six kinds of arhat only to sharpen the unshakable, not as a full doxography. Conclusion: the unshakable is the *floor* of mastery — if mastery can fall back, bondage still remains; only the unshakable is the consummation of the mastery of exhaustion.
 
 **Keywords**: unshakable liberation of mind, liberation of mind, liberation by wisdom, time-independent liberation, time-dependent liberation, six kinds of arhat, regressible type, named jewel-treasure, fetters of being exhausted, mastery, akuppā
 
@@ -40,17 +40,17 @@ This forces the present paper's question. A liberation that can still be shaken 
 
 This paper argues the latter: the unshakable is the *floor* of mastery. If mastery can fall back, then there is still a place where it can be taken away — still bondage, not yet the thoroughness of "nothing left to bind"; only when "there is no condition that could make it fall back" is the unobstructedness full. So scripture treats the unshakable not as a flower upon the brocade but as a monk's "named jewel-treasure" (the most precious in the simile of the seven treasures), and makes "the unshakable liberation of mind" the verse-conclusion of "all the fetters of being exhausted." The unshakable is just what the mastery of exhaustion looks like once it is through to the bottom.
 
-This paper continues from the prior and enters Part 2, "Liberation of Mind and Liberation by Wisdom." The prior paper's 2.3 established liberation of mind and liberation by wisdom as the twofold-liberation 定型句 of the exhaustion of taints; this paper takes the "liberation of mind" side and treats its highest qualifier — the unshakable. (The discrimination of liberation by wisdom from liberation both-ways is treated by the next paper, P03.) The argument: §II presents canon and śāstra; §III argues in three layers (the unshakable as the highest aspect of the twofold liberation; the unshakable as "not waiting on time, not falling back"; the unshakable shown only against the contrast of "regressible"); §IV is cut; §V corrects; §VI concludes.
+This paper continues from the prior and enters Part 2, "Liberation of Mind and Liberation by Wisdom." The prior paper's 2.3 established liberation of mind and liberation by wisdom as the twofold-liberation formula of the exhaustion of taints; this paper takes the "liberation of mind" side and treats its highest qualifier — the unshakable. (The discrimination of liberation by wisdom from liberation both-ways is treated by the next paper, P03.) The argument: §II presents canon and śāstra; §III argues in three layers (the unshakable as the highest aspect of the twofold liberation; the unshakable as "not waiting on time, not falling back"; the unshakable shown only against the contrast of "regressible"); §IV is cut; §V corrects; §VI concludes.
 
 ## II. Canonical Basis
 
-### 2.1 Liberation of Mind and by Wisdom: The Twofold-Liberation 定型句 (Continuing the Prior Paper)
+### 2.1 Liberation of Mind and by Wisdom: The Twofold-Liberation Formula (Continuing the Prior Paper)
 
 The liberation that the exhaustion of taints accomplishes is standardly stated as liberation of mind (*ceto-vimutti*) and liberation by wisdom (*paññā-vimutti*) together. *Saṃyukta-āgama*, fascicle 2:
 
 > Exhausting the taints in this Dharma, attaining the taintless, liberated in mind and liberated by wisdom, in this very life knowing and realizing for oneself, dwelling in fullness: "Birth is exhausted, the holy life has been lived, what was to be done is done, one knows there is no more becoming."[^1]
 
-This is the twofold-liberation 定型句 established in the prior paper's 2.3. This paper takes the "liberation of mind" side for closer treatment. "Liberation of mind" is the aspect of the mind liberated from greed and the other defilements, bound by nothing; and the consummation of this aspect scripture marks with one highest qualifier — "unshakable." What follows clarifies that "unshakable."
+This is the twofold-liberation formula established in the prior paper's 2.3. This paper takes the "liberation of mind" side for closer treatment. "Liberation of mind" is the aspect of the mind liberated from greed and the other defilements, bound by nothing; and the consummation of this aspect scripture marks with one highest qualifier — "unshakable." What follows clarifies that "unshakable."
 
 ### 2.2 The Śāstric Definition: The Unshakable Lineage-Nature, the Time-Independent Liberation
 
@@ -96,7 +96,7 @@ The first five kinds are named "occasion-cherishing / time-dependent liberation"
 
 The time-dependent has "a time of possible regression" (temporary liberation), the time-independent "no time of regression" (final liberation). This paper takes from the regressible-type distinction only the one contrast of "regressible / non-regressible" to sharpen the unshakable, *and stops there* — the full doxography of the six lineages (the Sarvāstivāda positing regression, the Dārṣṭāntikas disputing that the arhat does not regress, and so on) lies beyond this paper's theme and is not unfolded.
 
-> ✅ Doctrinally sound: 2.1 (the twofold-liberation 定型句) and 2.3 (the named jewel-treasure; the fetters-exhausted verse) are explicit canon; 2.2 (the unshakable lineage-nature; the gloss on time-independent; no-condition-for-regression) and 2.4 (the six lineages; the gloss on time-dependent) are Kośa śāstric precision (Noble Persons). The paper takes the single sense "unshakable = without falling-back, not waiting on time," marking it as śāstra. The school dispute over "whether the arhat actually regresses" the paper marks as-is, takes no side on, and does not unfold (its detail belongs to school doctrine, beyond this paper's theme of mastery).
+> ✅ Doctrinally sound: 2.1 (the twofold-liberation formula) and 2.3 (the named jewel-treasure; the fetters-exhausted verse) are explicit canon; 2.2 (the unshakable lineage-nature; the gloss on time-independent; no-condition-for-regression) and 2.4 (the six lineages; the gloss on time-dependent) are Kośa śāstric precision (Noble Persons). The paper takes the single sense "unshakable = without falling-back, not waiting on time," marking it as śāstra. The school dispute over "whether the arhat actually regresses" the paper marks as-is, takes no side on, and does not unfold (its detail belongs to school doctrine, beyond this paper's theme of mastery).
 
 ## III. Core Argument
 
@@ -154,7 +154,7 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 ## 附註
 
-[^1]: *Saṃyukta-āgama*, fascicle 2, T02n0099_p0010c14. The twofold-liberation 定型句: "attaining the exhaustion of taints, the taintless, liberated in mind and liberated by wisdom, in this very life knowing and realizing for oneself, dwelling in fullness," followed by the self-verification 定型句. Continuing ARHAT-P01 §2.3.
+[^1]: *Saṃyukta-āgama*, fascicle 2, T02n0099_p0010c14. The twofold-liberation formula: "attaining the exhaustion of taints, the taintless, liberated in mind and liberated by wisdom, in this very life knowing and realizing for oneself, dwelling in fullness," followed by the self-verification formula. Continuing ARHAT-P01 §2.3.
 [^2]: *Abhidharmakośa*, fascicle 25 (Chapter on the Noble Persons, part 4), T29n1558_p0129b02. "The unshakable lineage-nature is called the last; just this is named the unshakable liberation of mind, because it is without falling-back and is liberation of mind. It is also named the time-independent liberation, because it does not wait on the occasion and is liberation. That is, samādhi manifests at will, not waiting on the conjunction of favorable conditions." The śāstric definition of the unshakable (without falling-back, not waiting on time). By Vasubandhu, trans. Xuanzang.
 [^3]: *Abhidharmakośa*, fascicle 25, T29n1558_p0130a22. The śāstra citing scripture: "the unshakable liberation of mind is realized with the body; I definitely declare there is no cause or condition for falling back from it." Proving the unshakable's "no cause or condition for falling back from it" (T29n1558_p0130a23).
 [^4]: *Madhyama-āgama*, fascicle 15 (the simile of the seven treasures), T01n0026_p0520b05. "A monk or nun has the unshakable liberation of mind as the named jewel-treasure … accomplishing it, can abandon evil and cultivate the good." Figuring the unshakable's supreme preciousness by the monarch's seven treasures.
@@ -167,7 +167,7 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 ### 一、佛教原典
 
-- *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fasc. 2, the twofold-liberation 定型句.)
+- *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fasc. 2, the twofold-liberation formula.)
 - *Madhyama-āgama* (中阿含經). Trans. Gautama Saṅghadeva. T01, no. 0026. (Fasc. 15, the named jewel-treasure in the seven-treasures simile; fasc. 29, the unshakable / fetters-exhausted verse.)
 - *Abhidharmakośa-bhāṣya* (阿毘達磨俱舍論). By Vasubandhu, trans. Xuanzang. T29, no. 1558. (Chapter on the Noble Persons, fasc. 25, the unshakable lineage-nature, the time-independent liberation, the six kinds of arhat, the gloss on time-dependent, no-condition-for-regression.)
 
@@ -179,7 +179,7 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 | Citation | Source | CBETA id |
 |---|---|---|
-| Twofold-liberation 定型句 · liberation of mind and wisdom (continuing the prior paper) | Saṃyukta-āgama, fasc. 2 | T02n0099_p0010c14 |
+| Twofold-liberation formula · liberation of mind and wisdom (continuing the prior paper) | Saṃyukta-āgama, fasc. 2 | T02n0099_p0010c14 |
 | Śāstric definition of the unshakable liberation of mind · without falling-back · not waiting on time | Kośa, fasc. 25 | T29n1558_p0129b02 |
 | Śāstra citing scripture · the unshakable realized with the body · no condition for falling back | Kośa, fasc. 25 | T29n1558_p0130a22 |
 | The unshakable liberation of mind as the named jewel-treasure (seven-treasures simile) | Madhyama-āgama, fasc. 15 | T01n0026_p0520b05 |
@@ -190,7 +190,7 @@ A simile: to argue "the immovability of bedrock," one needs "a thing that can be
 
 ## 系列論文交叉引用索引
 
-- **ARHAT-P01, "The Exhaustion of Taints Is Mastery"** §2.3, §3.3: this paper continues P01's twofold-liberation 定型句 (2.1) and grammar of subtraction (3.2's "the unshakable is still subtraction" directly continues P01's 3.3); the unshakable is the thoroughgoing of P01's "nothing left to bind."
+- **ARHAT-P01, "The Exhaustion of Taints Is Mastery"** §2.3, §3.3: this paper continues P01's twofold-liberation formula (2.1) and grammar of subtraction (3.2's "the unshakable is still subtraction" directly continues P01's 3.3); the unshakable is the thoroughgoing of P01's "nothing left to bind."
 - **ARHAT-P03, "Liberation by Wisdom and Liberation Both-Ways Distinguished"** (subsequent): this paper takes the "liberation of mind" side to treat the unshakable; P03 takes the discrimination of the twofold liberation (by wisdom / both-ways), composing with this paper the full breadth of Part 2.
 - **★ Realization-axis SRAMANA-P08, "The Five Higher Fetters Exhausted"** (seam side-reference): this paper's 2.3 "all the fetters of being exhausted" bears on P08's "the five higher fetters exhausted" — the fetters of being exhausted to where not one can move is this paper's unshakable; Realization speaks of their severing (how exhausted), Attainment of their aspect (exhausted to the unshakable).
 
