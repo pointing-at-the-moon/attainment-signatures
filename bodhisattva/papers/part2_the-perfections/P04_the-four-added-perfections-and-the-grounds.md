@@ -161,7 +161,7 @@ This section clears three misreadings adjacent to the thesis, the latter two bea
 
 ## 附註
 
-[^1]: 《瑜伽師地論》卷第四十九（菩薩地·四行差別之波羅蜜多行），T30n1579_p0565c18。彌勒說，玄奘譯。十波羅蜜多總列＋後四逐項定義（方便善巧＝十二行相·願＝五種大願·力＝十力加行清淨·智＝如實安立清淨妙智）。CBETA-verified.
+[^1]: 《瑜伽師地論》卷第四十九（菩薩地·四行差別之波羅蜜多行）, T30n1579_p0565c18. By Maitreya, trans. Xuanzang. The ten pāramitās are listed together, and the latter four are each defined: skill-in-means as the twelve aspects, vow as the five great vows, power as the purity of the application of the ten powers, and knowledge as the pure wondrous knowledge that establishes all things as they really are. CBETA-verified.
 [^2]: 《攝大乘論》卷下（入因果修差別勝相品第五），T31n1593_p0126b19。無著造，真諦譯。Latter four by Sanskrit name (upāya-kauśalya / praṇidhāna / bala / jñāna), each with its mark (dedicating to beings / drawing in vows / subduing-to-continue / establishing the six's wisdom), and the judgment "the latter four are to be known as post-realization non-discriminating wisdom, embracing all pāramitās."
 [^3]: 《瑜伽師地論》卷第七十八（攝決擇分·解深密經本地分相應），T30n1579_p0731a10。Citing the *Saṃdhinirmocana-sūtra*: skill-in-means is an auxiliary to the first three; the vow-pāramitā is an auxiliary to vigour. The four expressly marked as auxiliaries to the six.
 [^4]: 《攝大乘論》卷下（入因果修差別勝相品第五），T31n1593_p0126b18。"The ten pāramitās are accomplished in sequence: at the first six grounds the six, at the latter four grounds the four … the latter four are post-realization non-discriminating wisdom, embracing all pāramitās, not cultivated at the same time at every ground." The treatises' standard configuration of the ten against the ten grounds.
